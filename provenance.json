@@ -1,0 +1,30 @@
+{
+  "source": "C:\\Users\\fahreza kautsar\\Downloads\\index.html",
+  "source_modified": "2026-12-01",
+  "edition": "PORTIPITCH v5.0 Atelier Edition",
+  "sha256": "8a7bef9efbd8e6c1d9785f5c02c4e0cdbbc74c2d93fb423cc77a6044a01ade06",
+  "imported": "2026-12-07",
+  "content_modified": true,
+  "previous_variant": "../portipitch/index.html",
+  "fix": "Personal portfolio workflow, contextual local FLO, honest text feedback, project backup/import, print export, and responsive navigation fixes; source Downloads file unchanged.",
+  "workspace_sha256": "fd25a0eec9f441e4569fc1bb67c06fad00be3ff7176f5ff801504a5ea3d73a7e",
+  "workspace_files_sha256": {
+    "index.html": "fd25a0eec9f441e4569fc1bb67c06fad00be3ff7176f5ff801504a5ea3d73a7e",
+    "app.js": "5dc0eee9f119e895d2dc1204fdad793fd8aea7dd0cedb4ba923a8a77c5d1ea04",
+    "coach.js": "eea2ef3a9204d106bb24c68b4adb3706d530c487bc7dc33be433fed21b01d758",
+    "studio-flow.js": "4c1643c4eaad1eead68ffa27af6f34ed203c9d0affcc07a4556ef71e8f715d84",
+    "studio-flow.css": "54454c7ae32fee3bd9b3442ea6487be8c1b82407d6716508784e4aa92e0880b4",
+    "journey.js": "a60bbe9516e04036c6551126e93689943d8ee0b454c9d10c9825c291a404f761",
+    "journey.css": "e21cae1ffe1619d8d87d2b43df830b23e7b6c5a7a2af6b0fa58f8b95b5927c0a",
+    "project-library.js": "ad1f9ea35df1ea7f98e9c57827037e3e2ce4406959671a993c8a5c95b8a3c428",
+    "project-library.css": "e436e09b64e6f1e5f451310270716fe77ebf0d5135533a64dbd6ed65fa3fe963",
+    "interview.js": "105bb3dbb35db9db97fd2fb4d07a47f5a70e6e2e79ed2c54aa97868bba2e5809",
+    "interview.css": "04e5f42f223cab00645247cad02493ce418f2d74ec8c15c3dac35343e241683c",
+    "export-preview.js": "04dbff6dff52c96159f9c4afa3d1e27f8cfda708dddae1a4a6f2351aac274a43",
+    "export-preview.css": "4d51185f2a3b65273a48968707c3625b00d69b70e28ca2412f10ac71b9d22710"
+  },
+  "last_improved": "2026-12-08",
+  "product_name": "The Arich Studio",
+  "assistant_name": "Niko",
+  "rebranded": "2026-12-08"
+}
